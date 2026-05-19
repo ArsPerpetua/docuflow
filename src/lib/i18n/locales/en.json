@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "DocuFlow",
+    "subtitle": "Document Workflow Manager"
+  },
+  "kanban": {
+    "board": "Document Board",
+    "empty": "No documents",
+    "columns": {
+      "draft": "Draft",
+      "review": "Review",
+      "revised": "Revised",
+      "approved": "Approved"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalDocs": "Total Documents",
+    "needsReview": "Needs Review",
+    "approved": "Approved",
+    "topPriority": "Top Priority Document",
+    "priorityQueue": "Priority Queue",
+    "myDocuments": "My Documents",
+    "noPriority": "No documents to review"
+  },
+  "document": {
+    "deadline": "Deadline",
+    "daysLeft": "{{count}} days left",
+    "overdue": "Overdue",
+    "urgency": {
+      "1": "Low",
+      "2": "Medium",
+      "3": "High"
+    },
+    "score": "Priority score"
+  },
+  "nav": {
+    "board": "Board",
+    "dashboard": "Dashboard"
+  }
+}

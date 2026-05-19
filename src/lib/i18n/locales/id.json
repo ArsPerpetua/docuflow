@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "DocuFlow",
+    "subtitle": "Manajer Alur Dokumen"
+  },
+  "kanban": {
+    "board": "Papan Dokumen",
+    "empty": "Tidak ada dokumen",
+    "columns": {
+      "draft": "Draf",
+      "review": "Review",
+      "revised": "Direvisi",
+      "approved": "Disetujui"
+    }
+  },
+  "dashboard": {
+    "title": "Dasbor",
+    "totalDocs": "Total Dokumen",
+    "needsReview": "Perlu Ditinjau",
+    "approved": "Disetujui",
+    "topPriority": "Dokumen Prioritas Utama",
+    "priorityQueue": "Antrean Prioritas",
+    "myDocuments": "Dokumen Saya",
+    "noPriority": "Tidak ada dokumen untuk ditinjau"
+  },
+  "document": {
+    "deadline": "Tenggat",
+    "daysLeft": "{{count}} hari lagi",
+    "overdue": "Sudah lewat",
+    "urgency": {
+      "1": "Rendah",
+      "2": "Sedang",
+      "3": "Tinggi"
+    },
+    "score": "Skor prioritas"
+  },
+  "nav": {
+    "board": "Papan",
+    "dashboard": "Dasbor"
+  }
+}
