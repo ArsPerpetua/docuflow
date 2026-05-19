@@ -46,7 +46,7 @@ export default function DocumentCard({ document: doc }: Props) {
       tabIndex={0}
       style={{
         transform: CSS.Transform.toString(transform),
-        transition,
+        transition: transition ?? 'box-shadow 0.15s, opacity 0.15s',
         opacity: isDragging ? 0.45 : 1,
         background: 'var(--bg-white)',
         border: '1px solid var(--border-light)',
@@ -56,7 +56,6 @@ export default function DocumentCard({ document: doc }: Props) {
         cursor: isDragging ? 'grabbing' : 'grab',
         userSelect: 'none',
         boxShadow: isDragging ? 'var(--shadow-md)' : 'var(--shadow-sm)',
-        transition: 'box-shadow 0.15s, opacity 0.15s',
       }}
     >
       {/* Title */}
