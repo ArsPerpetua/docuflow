@@ -36,7 +36,7 @@ function mapDocument(doc: DocumentApi): Document {
 }
 
 async function fetchDocuments(): Promise<Document[]> {
-  const res = await fetch(`${API_BASE_URL}/api/documents`);
+  const res = await fetch(`${API_BASE_URL}/api/documents/`);
   if (!res.ok) throw new Error('Gagal mengambil data dokumen');
   const data: DocumentApi[] = await res.json();
   return data.map(mapDocument);

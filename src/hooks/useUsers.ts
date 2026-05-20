@@ -22,7 +22,7 @@ function mapUser(user: UserApi): User {
 }
 
 async function fetchUsers(): Promise<User[]> {
-  const res = await fetch(`${API_BASE_URL}/api/users`);
+  const res = await fetch(`${API_BASE_URL}/api/users/`);
   if (!res.ok) {
     throw new Error('Gagal mengambil data user');
   }
